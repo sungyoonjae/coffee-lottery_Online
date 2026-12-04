@@ -499,7 +499,7 @@ function joinRoom() {
     hostConn = peer.connect(PREFIX + code, { reliable: true });
 
     const timer = setTimeout(() => {
-      if (!opened) failJoin('방에 연결하지 못했어요. 코드를 확인하거나, 회사·학교 네트워크라면 다른 네트워크(휴대폰 핫스팟 등)로 시도해보세요.');
+      if (!opened) failJoin('방에 연결하지 못했어요. 방 코드를 확인하거나 잠시 후 다시 시도해주세요.');
     }, 12000);
 
     hostConn.on('open', () => {
